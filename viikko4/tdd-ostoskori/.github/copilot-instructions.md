@@ -34,7 +34,8 @@ Keep related cart behavior in `Ostoskori`, line-item quantity behavior in `Ostos
 
 ## Additional instructions
 
-- Tests executed with uv run pytest
-- Code of ostos.py and tuote.py should not be changed
+- All tests executed with uv run pytest
+- Never change ostos.py or tuote.py
 - Tests should not be edited unless explicitly asked
 - Always implement absolutely minimal code that makes the tests pass
+- Implement only the functionality required by the current test. Do not anticipate future requirements
