@@ -23,9 +23,17 @@ class TestOstoskori(unittest.TestCase):
         self.assertEqual(self.kori.hinta(), maito.hinta())
 
     def test_kahden_eri_tuotteen_lisaamisen_jalkeen_korissa_kaksi_tavaraa(self):
-            maito = Tuote("Maito", 3)
-            self.kori.lisaa_tuote(maito)           
-            leipä = Tuote("Leipä", 2)
-            self.kori.lisaa_tuote(leipä)
+        maito = Tuote("Maito", 3)
+        leipä = Tuote("Leipä", 2)
+        self.kori.lisaa_tuote(maito)           
+        self.kori.lisaa_tuote(leipä)
 
-            self.assertEqual(self.kori.tavaroita_korissa(), 2)
+        self.assertEqual(self.kori.tavaroita_korissa(), 2)
+
+    def test_kahden_eri_tuotteen_lisaamisen_jalkeen_korissa_kaksi_tavaraa(self):
+        maito = Tuote("Maito", 3)
+        leipä = Tuote("Leipä", 2)
+        self.kori.lisaa_tuote(maito)           
+        self.kori.lisaa_tuote(leipä)
+    
+        self.assertEqual(self.kori.hinta(), maito.hinta() + leipä.hinta())
