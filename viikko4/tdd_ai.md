@@ -1,0 +1,2 @@
+Mielestäni agentti teki hyviä testejä. Osassa A muuten toteutti toteutukset hyvin, mutta alussa teki enemmän kuin testi edellytti. Tilanne korjautui tiukentamalla ohjetiedostoa kerran. Agentti ei yrittänyt missään vaiheessa läpäistä testiä huijaamalla.
+Työnjako A tuntui paremmalta, sillä siinä pysyi paremmin kartalla siitä, mitä toteutusta on tarkoitus tehdä ja testata sekä siinä mitä agentti tekee.
